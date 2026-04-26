@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-vnd-orange: #F37021;
+  --color-vnd-orange-dark: #D45B10;
+  --color-vnd-black: #212121;
+  --color-vnd-gray: #757575;
+  --color-vnd-bg: #F5F5F5;
+}
+
+@layer base {
+  body {
+    @apply bg-vnd-bg text-vnd-black font-sans antialiased;
+  }
+}
+
+.vnd-card {
+  @apply bg-white rounded-xl shadow-lg border border-gray-100 overflow-hidden;
+}
+
+.vnd-button-primary {
+  @apply bg-vnd-orange text-white py-3 px-6 rounded-lg font-semibold transition-all hover:bg-vnd-orange-dark active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2;
+}
+
+.vnd-button-secondary {
+  @apply bg-white text-vnd-black border border-gray-300 py-3 px-6 rounded-lg font-semibold transition-all hover:bg-gray-50 active:scale-[0.98] flex items-center justify-center gap-2;
+}
+
+.vnd-input {
+  @apply w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-vnd-orange/30 focus:border-vnd-orange transition-all;
+}

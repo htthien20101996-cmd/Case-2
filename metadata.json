@@ -1,0 +1,6 @@
+{
+  "name": "VNDIRECT AGM Registration",
+  "description": "Hệ thống đăng ký tham dự Đại hội cổ đông trực tuyến cho cổ đông VNDIRECT, tích hợp xác thực OTP và đồng bộ đa hệ thống.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
